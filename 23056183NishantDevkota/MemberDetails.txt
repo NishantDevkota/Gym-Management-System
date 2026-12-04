@@ -1,0 +1,6 @@
+12    Nishant Devkota Kathmandu       9867885433      nishant1@gmail.com        2025-07-23 Regular    1000.0     0     false      Paid       5.0%            950.0          
+13    Nishant Devkota Kathmandu       9867885433      nishant1@gmail.com        2025-07-23 Premium    2000.0     0     false      2000.00    15.0%           1700.00        
+11    Nishant Devkota Kathmandu       9867885433      nishant1@gmail.com        2025-07-23 Regular    1000.0     0     false      Paid       5.0%            950.0          
+10    Nishant Devkota Kathmandu       9867885433      nishant1@gmail.com        2025-07-23 Premium    2000.0     1     false      2000.00    15.0%           1700.00        
+8     Nishant Devkota Kathmandu       9867885433      nishant1@gmail.com        2025-07-23 Regular    1000.0     0     false      Paid       5.0%            950.0          
+7     Nishant Devkota Kathmandu       9867885433      nishant1@gmail.com        2025-07-23 Regular    1000.0     0     false      Paid       5.0%            950.0          
